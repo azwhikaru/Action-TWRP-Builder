@@ -174,3 +174,4 @@ jobs:
           Target: ${{ github.event.inputs.BUILD_TARGET }}.img
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+sudo apt-get remove -y ... linux-modules-extra-$(uname -r) || true
